@@ -1,0 +1,5 @@
+com\Student_repository\StudentDetail_repository.class
+com\Student_model\StudentDetail_model.class
+com\StudentDetailRestApi\StudentDetail_RestApi_MySql\App.class
+com\Student_service\StudentDetail_service.class
+com\Student_controller\StudentDetail_controller.class
